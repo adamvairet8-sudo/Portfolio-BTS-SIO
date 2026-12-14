@@ -1,7 +1,9 @@
 # Informations manquantes — Portfolio Adam VAIRET
 
 Ce fichier recense toutes les informations qu'Adam doit fournir pour completer son portfolio.
-Chaque element est marque visuellement sur le site par un **placeholder** (bordure violette en pointilles + animation pulsante).
+> **Mise en ligne (decembre 2026)** : a la demande d'Adam, les placeholders visibles ont ete retires du site pour la mise en ligne sur Netlify.
+> Les elements encore `[ ]` ci-dessous ne sont donc plus affiches : quand Adam fournit l'info, on ajoute directement le contenu reel.
+> Le bouton « Telecharger mon CV » a aussi ete retire (le PDF de docs/ contient son adresse et son telephone) et la colonne « Niveau » du tableau de synthese supprimee.
 
 ---
 

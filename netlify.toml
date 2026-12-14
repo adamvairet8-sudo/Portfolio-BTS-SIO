@@ -1,0 +1,18 @@
+# ==========================================================================
+# Deploiement Netlify
+# Seuls les fichiers du site sont publies (dossier dist/) : les fichiers de
+# travail (CLAUDE.md, MISSING-INFO.md, .claude/, Docker) et le CV PDF de docs/
+# (adresse et telephone perso) ne sont pas en ligne.
+# ==========================================================================
+[build]
+  command = "rm -rf dist && mkdir dist && cp -r index.html html assets images dist/"
+  publish = "dist"
+
+# Memes en-tetes de securite que docker/security-headers.conf
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "geolocation=(), microphone=(), camera=()"
